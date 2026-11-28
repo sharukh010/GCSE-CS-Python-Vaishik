@@ -1,0 +1,16 @@
+Grading system: 
+Take score from the user 0 - 100 
+90-100 => A+ 
+80-90 => A 
+70-80 => B+ 
+60-70 => B 
+50-60 => C 
+40-50 => E 
+0-40 => F 
+
+
+sample input: 
+Enter the score: 78
+
+sample output: 
+Grade: B+ 
