@@ -29,26 +29,20 @@ elif user_choice == PAPER:
 elif user_choice == SCISSORS: 
     print("User: SCISSORS")
 
-
-if program_choice == ROCK: 
+if program_choice == user_choice: 
+    print("It's a draw")
+elif program_choice == ROCK: 
     if user_choice == PAPER: 
         print("Winner: User")
     elif user_choice == SCISSORS: 
         print("Winner: Program")
-    else: 
-        print("It's a draw")
 elif program_choice == PAPER: 
     if user_choice == ROCK: 
         print("Winner: Program")
     elif user_choice == SCISSORS: 
         print("Winner: User")
-    else: 
-        print("It's a draw")
 elif program_choice == SCISSORS: 
     if user_choice == ROCK: 
         print("Winner: User")
     elif user_choice == PAPER: 
         print("Winner: Program")
-    else: 
-        print("It's a draw")
-
