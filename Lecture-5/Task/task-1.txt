@@ -1,0 +1,19 @@
+Write a program which takes day number (1-7) as input and prints what day of week it is 
+1. Monday 
+2. Tuesday 
+...
+7. Sunday 
+
+sample Input: 
+Day number: 5
+
+sample Output: 
+Day name: Friday
+
+
+sample Input: 
+Day number: 10
+
+sample output: 
+Invalid Day number 
+Day name: None 
