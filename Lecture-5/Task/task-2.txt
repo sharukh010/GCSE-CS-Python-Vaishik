@@ -1,0 +1,14 @@
+Write a program which can count number of digits inside a word 
+
+sample input: 
+Enter text: wor1d23
+
+sample output: 
+digit count: 3
+
+
+sample input: 
+Enter text: apple 
+
+sample output: 
+digit count: 0 
