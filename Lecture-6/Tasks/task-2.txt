@@ -1,0 +1,27 @@
+Write a program which takes two texts of same length as input from the user 
+and then it will only print the the character if it is matching in both the words 
+
+sample input: 
+Text-1: Vaishik
+Text-2: Victory
+
+sample output: 
+V 
+
+
+sample input: 
+Text-1: Moon 
+Text-2: Soon 
+
+sample output: 
+o 
+o 
+n 
+
+
+sample input: 
+Text-1: Madam 
+Text-2: Sir 
+
+sample output: 
+mismatched length try again 
