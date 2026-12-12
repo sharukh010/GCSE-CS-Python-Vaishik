@@ -1,0 +1,25 @@
+write a program which take a text as input 
+and print all the characters except for vowels 
+
+sample input: 
+Tridapro 
+
+sample output: 
+Trdpr 
+
+
+
+write a program which takes a text as input 
+and print all the characters until - 
+
+sample input: 
+mis-matched
+
+sample output: 
+mis 
+
+sample input: 
+foot-ball 
+
+sample output: 
+foot
