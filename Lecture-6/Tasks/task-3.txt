@@ -13,6 +13,6 @@ sample output:
 
 note: 
 1. step > 0
-- Step cannot be negative  
+- Step cannot be negative or zero 
 2. N > 1 
 - N cannot be less than 1 
