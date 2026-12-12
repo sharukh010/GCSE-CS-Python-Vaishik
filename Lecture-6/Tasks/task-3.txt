@@ -1,0 +1,18 @@
+write a program which takes following input 
+
+sample input: 
+N: 5 
+Step: 3 
+
+you need to print sum of every third number from 1 ,
+1 + 4 
+
+sample output: 
+5 
+
+
+note: 
+1. step > 0
+- Step cannot be negative  
+2. N > 1 
+- N cannot be less than 1 
