@@ -1,0 +1,7 @@
+Write a program to take a text as a input from user 
+and print only the even index characters 
+sample input: 
+Welcome to Tridapro
+sample output: 
+wloe o rdpo 
+
