@@ -12,3 +12,44 @@ Sample output:
 Count: 0 
 
 note: when the characater is entered make sure you count the characaters without any case sensitivity ex: for k both 'k' and 'K' should be counted 
+
+Explanation: 
+Phrase = "Hello its a Sunday"
+character = "s"
+"H" == "s"
+"e" == "s"
+"l" == "s"
+"l" == "s"
+"o" == "s"
+" " == "s"
+"i" == "s"
+"t" == "s"
+"s" == "s" -> this will increase the counter
+" " == "s"
+"a" == "s"
+" " == "s"
+"S" == "s" -> same character but mismatching casing 
+"u" == "s"
+"n" == "s"
+"d" == "s"
+"a" == "s"
+"y" == "s"
+
+"h" == "s"
+"e" == "s"
+"l" == "s"
+"l" == "s"
+"o" == "s"
+" " == "s"
+"i" == "s"
+"t" == "s"
+"s" == "s" -> this will increase the counter
+" " == "s"
+"a" == "s"
+" " == "s"
+"s" == "s" -> this will also increase the counter
+"u" == "s"
+"n" == "s"
+"d" == "s"
+"a" == "s"
+"y" == "s"
