@@ -33,30 +33,37 @@ Problems:
 1. case sensitivity -> change the prompt and question to lower while comparing 
 2. space senstivity
 3. unable to answer partial questions
+
+
+how are you -> p1 
+    how    are    you -> p2 
+
+howareyou
+howareyou
 """
 while True: 
     prompt = input("Prompt: ")
-    if prompt == QUESTION1: 
+    if prompt.lower().replace(" ","") in QUESTION1.lower().replace(" ",""): 
         print(f"Response: {ANSWER1}")
-    elif prompt == QUESTION2: 
+    elif prompt.lower().replace(" ","") in QUESTION2.lower().replace(" ",""): 
         print(f"Response: {ANSWER2}")
-    elif prompt == QUESTION3: 
+    elif prompt.lower().replace(" ","") in QUESTION3.lower().replace(" ",""): 
         print(f"Response: {ANSWER3}")
-    elif prompt == QUESTION4: 
+    elif prompt.lower().replace(" ","") in QUESTION4.lower().replace(" ",""): 
         print(f"Response: {ANSWER4}")
-    elif prompt == QUESTION5: 
+    elif prompt.lower().replace(" ","") in QUESTION5.lower().replace(" ",""): 
         print(f"Response: {ANSWER5}")
-    elif prompt == QUESTION6: 
+    elif prompt.lower().replace(" ","") in QUESTION6.lower().replace(" ",""): 
         print(f"Response: {ANSWER6}")
-    elif prompt == QUESTION7: 
+    elif prompt.lower().replace(" ","") in QUESTION7.lower().replace(" ",""): 
         print(f"Response: {ANSWER7}")
-    elif prompt == QUESTION8: 
+    elif prompt.lower().replace(" ","") in QUESTION8.lower().replace(" ",""): 
         print(f"Response: {ANSWER8}")
-    elif prompt == QUESTION9: 
+    elif prompt.lower().replace(" ","") in QUESTION9.lower().replace(" ",""): 
         print(f"Response: {ANSWER9}")
-    elif prompt == QUESTION10: 
+    elif prompt.lower().replace(" ","") in QUESTION10.lower().replace(" ",""): 
         print(f"Response: {ANSWER10}")
-    elif prompt == "quit": 
+    elif prompt.lower().replace(" ","") in "quit": 
         print("Exiting...")
         break 
     else: 
