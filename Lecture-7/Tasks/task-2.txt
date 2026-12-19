@@ -1,0 +1,10 @@
+write a program to count number of digits in a phrase 
+sample input: 
+Phrase: James Bond 007 
+sample output: 
+count: 3 
+
+sample input: 
+Phrase: Hello 
+sample output: 
+count: 0

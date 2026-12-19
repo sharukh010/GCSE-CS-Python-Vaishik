@@ -1,0 +1,14 @@
+Write a program which takes a phrase as input and a character as input you will need to find out the count of occurence of the character in the phrase
+Sample input: 
+Phrase: James Bond 007 
+Character: 0 
+Sample output: 
+Count: 2 
+
+Sample input: 
+Phrase: Justice League 
+Character: k 
+Sample output: 
+Count: 0 
+
+note: when the characater is entered make sure you count the characaters without any case sensitivity ex: for k both 'k' and 'K' should be counted 
