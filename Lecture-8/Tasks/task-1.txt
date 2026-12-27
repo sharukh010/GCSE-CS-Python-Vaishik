@@ -1,0 +1,8 @@
+Write a program which is going to take savings target from the user now run a loop and take daily savings of the user count the number of days it is taking to reach that goal / target once you hit the target or go above the target print "you have reached the target in {days} days"
+
+sample run: 
+Enter the Target Savings: 100 
+Day-1 Savings: 30 
+Day-2 Savings: 90 
+Total Savings: 120 
+You have reached the targeat in 2 days 
