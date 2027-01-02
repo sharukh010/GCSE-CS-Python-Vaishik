@@ -1,0 +1,15 @@
+Create 3 different lists and  store the following values inside it 
+name: str ,age: int ,date of birth : str (dd-mm-yyyy)
+
+1. me -> store your details 
+2. mother -> store your mother details 
+3. father -> store your father details 
+
+after creating the list use for loop to print data inside each list 
+
+sample output: 
+<Title> (me/father/mother)
+Alex
+14
+11-02-2017
+
